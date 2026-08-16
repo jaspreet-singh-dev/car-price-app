@@ -51,7 +51,8 @@ st.markdown(
 # ----------------------------------------------------------------------------
 @st.cache_resource
 def load_model():
-    return joblib.load("car_price_model.pkl")
+    MODEL_PATH = Path(__file__).parent / "car_price_model.pkl"
+    return joblib.load(MODEL_PATH)
 
 
 @st.cache_data
